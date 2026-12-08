@@ -12,10 +12,10 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "node-sass": "^4.12.0",
+    "node-sass": "^9.0.0",
     "parcel-bundler": "^1.12.3"
   },
   "dependencies": {
-    "serve": "^11.1.0"
+    "serve": "^14.2.8"
   }
 }
